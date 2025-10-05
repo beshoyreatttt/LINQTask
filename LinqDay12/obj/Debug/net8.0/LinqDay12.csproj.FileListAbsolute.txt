@@ -1,0 +1,14 @@
+G:\UpSkilling\assignments\LinqDay12\bin\Debug\net8.0\LinqDay12.exe
+G:\UpSkilling\assignments\LinqDay12\bin\Debug\net8.0\LinqDay12.deps.json
+G:\UpSkilling\assignments\LinqDay12\bin\Debug\net8.0\LinqDay12.runtimeconfig.json
+G:\UpSkilling\assignments\LinqDay12\bin\Debug\net8.0\LinqDay12.dll
+G:\UpSkilling\assignments\LinqDay12\bin\Debug\net8.0\LinqDay12.pdb
+G:\UpSkilling\assignments\LinqDay12\obj\Debug\net8.0\LinqDay12.GeneratedMSBuildEditorConfig.editorconfig
+G:\UpSkilling\assignments\LinqDay12\obj\Debug\net8.0\LinqDay12.AssemblyInfoInputs.cache
+G:\UpSkilling\assignments\LinqDay12\obj\Debug\net8.0\LinqDay12.AssemblyInfo.cs
+G:\UpSkilling\assignments\LinqDay12\obj\Debug\net8.0\LinqDay12.csproj.CoreCompileInputs.cache
+G:\UpSkilling\assignments\LinqDay12\obj\Debug\net8.0\LinqDay12.dll
+G:\UpSkilling\assignments\LinqDay12\obj\Debug\net8.0\refint\LinqDay12.dll
+G:\UpSkilling\assignments\LinqDay12\obj\Debug\net8.0\LinqDay12.pdb
+G:\UpSkilling\assignments\LinqDay12\obj\Debug\net8.0\LinqDay12.genruntimeconfig.cache
+G:\UpSkilling\assignments\LinqDay12\obj\Debug\net8.0\ref\LinqDay12.dll
